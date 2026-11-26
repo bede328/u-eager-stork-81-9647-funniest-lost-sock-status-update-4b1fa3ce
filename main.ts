@@ -1,5 +1,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
+// The chosen line: first-person sock voice, premise clear (escaped, hiding in
+// the sofa), punchline in the last few words — its "lost" partner is being
+// worn with sandals.
 const LINE =
   "I am the sock that got away. Currently hiding in the sofa, watching my owner wear my partner with sandals.";
 
